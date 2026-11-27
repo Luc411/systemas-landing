@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de llamadas</title>
+<meta name="description" content="Cuántas llamadas perdés por mes por no contestar a tiempo, con 4 datos.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEFBF2;--card:#ffffff;--ink:#1f2622;--soft:#5b6660;--line:#cfe6d7;--accent:#0E7F39;--ok:#0E7F39;--field:#f7fcf9;--banda:#074435}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#03241C;--card:#0b2f25;--ink:#f1f1f1;--soft:#a9a9a9;--line:#333;--accent:#1ED760;--ok:#1ED760;--field:#13201a;--banda:#074435}}
+:root[data-theme="dark"]{--bg:#03241C;--card:#0b2f25;--ink:#f1f1f1;--soft:#a9a9a9;--line:#333;--accent:#1ED760;--ok:#1ED760;--field:#13201a;--banda:#074435}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.55rem;line-height:1.2;margin:0 0 6px}
+.sub{color:var(--soft);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+label{display:block;font-weight:600;margin:0 0 4px}
+.hint{display:block;color:var(--soft);font-size:.88rem;font-weight:400;margin-bottom:8px}
+.campo{margin-bottom:18px}
+.campo:last-child{margin-bottom:0}
+input{width:100%;font:inherit;font-size:1.15rem;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink)}
+input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.res{display:grid;gap:12px}
+.num{font-size:2.2rem;font-weight:800;color:var(--accent);line-height:1}
+.etq{color:var(--soft);font-size:.92rem}
+.vacio{color:var(--soft)}
+.cuenta{font-size:.88rem;color:var(--soft);border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.cta h2{font-size:1.1rem;margin:0 0 8px}
+.cta p{margin:0 0 8px}
+.cta strong.p{color:var(--accent)}
+.btn{display:inline-block;margin-top:6px;background:#1ED760;color:#03241C;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:30px}
+.cta{background:var(--banda);color:#fff;border:0}.cta h2{color:#fff}.cta p{color:#d8efe2}.cta strong{color:#1ED760}
+.marca{font-weight:700;color:var(--accent);margin-bottom:18px}
+.priv{font-size:.82rem;color:var(--soft);text-align:center;margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+<div class="marca">systemás</div>
+<h1>Cuántas llamadas perdés por no contestar a tiempo</h1>
+<p class="sub">Dejá de perder llamadas por no contestar a tiempo: sabé cuántas son con 4 datos, en el momento.</p>
+
+<div class="card">
+  <div class="campo">
+    <label for="m">1. ¿Cuántas personas nuevas te escriben por semana?</label>
+    <span class="hint">Gente que pregunta por primera vez, no clientes ni amigos. Si no sabés, contá las de la última semana.</span>
+    <input id="m" type="number" inputmode="numeric" min="0" placeholder="por ejemplo 20">
+  </div>
+  <div class="campo">
+    <label for="t">2. De cada 10, ¿a cuántas les contestás tarde o se te quedan en visto?</label>
+    <span class="hint">Tarde = más de una hora después. En visto = el último mensaje es tuyo y no volvieron.</span>
+    <input id="t" type="number" inputmode="numeric" min="0" max="10" placeholder="de 0 a 10">
+  </div>
+  <div class="campo">
+    <label for="a">3. De cada 10 que atendés a tiempo, ¿cuántas terminan en una llamada?</label>
+    <span class="hint">Mirá tu calendario: llamadas agendadas contra mensajes que contestaste rápido.</span>
+    <input id="a" type="number" inputmode="numeric" min="0" max="10" placeholder="de 0 a 10">
+  </div>
+  <div class="campo">
+    <label for="c">4. De cada 10 llamadas, ¿cuántas te compran?</label>
+    <input id="c" type="number" inputmode="numeric" min="0" max="10" placeholder="de 0 a 10">
+  </div>
+  <div class="campo">
+    <label for="v">Opcional: ¿cuánto te deja una venta?</label>
+    <span class="hint">En la moneda que uses. Si lo dejás vacío, no se calcula la plata.</span>
+    <input id="v" type="number" inputmode="numeric" min="0" placeholder="por ejemplo 500">
+  </div>
+</div>
+
+<div class="card" aria-live="polite">
+  <div id="vacio" class="vacio">Completá los 4 datos y el resultado aparece acá.</div>
+  <div id="res" class="res" hidden>
+    <div><div class="num" id="rl">0</div><div class="etq">llamadas que se te van por mes</div></div>
+    <div><div class="num" id="rc">0</div><div class="etq">clientes que se te van por mes</div></div>
+    <div id="bp" hidden><div class="num" id="rp">0</div><div class="etq">plata que se te va por mes</div></div>
+  </div>
+  <div class="cuenta" id="cuenta" hidden></div>
+</div>
+
+<div class="card cta">
+  <h2>Si el número te dolió</h2>
+  <p>Eso lo resuelve un setter que conteste a toda hora y siga a los que quedan en visto.</p>
+  <p>Estoy instalando el setter completo <strong>gratis a cinco personas</strong> que venden por Instagram, a cambio de que lo usen 30 días, me den su opinión y graben un video. Son cinco <strong>porque la instalación la hago yo, llamada por llamada, y la pago yo.</strong></p>
+  <a class="btn" href="https://ig.me/m/luca.abalos">Mandame SETTER por mensaje</a>
+  <p style="font-size:.85rem;margin-top:10px">Te pregunto dos cosas para ver si te sirve.</p>
+</div>
+
+<p class="priv">Tus números no salen de esta página: la cuenta se hace en tu teléfono y no se guarda nada.</p>
+</main>
+<script>
+(function(){
+  var ids=["m","t","a","c","v"], el={};
+  ids.forEach(function(k){el[k]=document.getElementById(k);el[k].addEventListener("input",calc);});
+  function n(k){var x=parseFloat(el[k].value);return isNaN(x)?null:x;}
+  function cap(x){return Math.max(0,Math.min(10,x));}
+  function fmt(x){return x<10?(Math.round(x*10)/10).toLocaleString("es-AR"):Math.round(x).toLocaleString("es-AR");}
+  function calc(){
+    var m=n("m"),t=n("t"),a=n("a"),c=n("c"),v=n("v");
+    var ok=m!==null&&t!==null&&a!==null&&c!==null&&m>=0;
+    document.getElementById("vacio").hidden=ok;
+    document.getElementById("res").hidden=!ok;
+    document.getElementById("cuenta").hidden=!ok;
+    if(!ok)return;
+    t=cap(t);a=cap(a);c=cap(c);
+    var mes=m*52/12, perdidos=mes*t/10, llamadas=perdidos*a/10, clientes=llamadas*c/10;
+    document.getElementById("rl").textContent=fmt(llamadas);
+    document.getElementById("rc").textContent=fmt(clientes);
+    var hayV=v!==null&&v>0;
+    document.getElementById("bp").hidden=!hayV;
+    if(hayV)document.getElementById("rp").textContent=fmt(clientes*v);
+    document.getElementById("cuenta").textContent=
+      "La cuenta: "+fmt(m)+" por semana son unas "+fmt(mes)+" por mes. Se te enfrían "+fmt(t)+" de cada 10, o sea "+fmt(perdidos)+
+      ". Si hubieran llegado a llamada como los que atendés a tiempo ("+fmt(a)+" de cada 10), serían "+fmt(llamadas)+
+      " llamadas, y con "+fmt(c)+" de cada 10 comprando, "+fmt(clientes)+" clientes. Supone que los que se te enfriaron se habrían comportado como los que atendiste bien: puede ser más o menos.";
+  }
+})();
+</script>
+</body>
+</html>
