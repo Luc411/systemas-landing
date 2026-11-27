@@ -10,14 +10,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--primary:#1868DB;--primary-h:#1558BC;--ink:#292A2E;--dim:#505258;--soft:#6B6E76;--bg:#F8F8F8;--card:#fff;--line:#EFF0F1;--line2:#DEDFE2;--field:#fff;--hl:#E9F2FE;--ok:#1F845A;--raised:0 1px 1px #1E1F2140,0 0 1px #1E1F214F}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#E8E9EB;--dim:#B8BBC2;--soft:#9A9DA5;--bg:#16171A;--card:#1F2125;--line:#2C2E33;--line2:#3A3D43;--field:#16171A;--hl:#1C2B44;--primary:#4C8DF0;--primary-h:#6A9FF2;--raised:0 0 0 1px #2C2E33}}
-:root[data-theme="dark"]{--ink:#E8E9EB;--dim:#B8BBC2;--soft:#9A9DA5;--bg:#16171A;--card:#1F2125;--line:#2C2E33;--line2:#3A3D43;--field:#16171A;--hl:#1C2B44;--primary:#4C8DF0;--primary-h:#6A9FF2;--raised:0 0 0 1px #2C2E33}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.57 Inter,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 .vh{height:60px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 16px;gap:8px;position:sticky;top:0;z-index:5}
 .vh-logo{display:flex;align-items:center;gap:8px;font-size:19px;font-weight:700;letter-spacing:-.3px;color:var(--ink);text-decoration:none}
 .vh-logo i{width:32px;height:32px;border-radius:8px;background:var(--primary);color:#fff;font-style:normal;display:grid;place-items:center;font-size:17px;padding-bottom:2px}
 .vh-logo span{color:var(--primary)}
+html{color-scheme:light}
 .vh-sep{width:1px;height:24px;background:var(--line2);margin:0 8px}
 .vh-sec{font-weight:600;color:var(--dim);font-size:14px;text-decoration:none}
 main{max-width:640px;margin:0 auto;padding:32px 16px 64px}
@@ -42,7 +41,7 @@ input:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:tra
 </style>
 </head>
 <body>
-<header class="vh"><a class="vh-logo" href="./"><i>s</i>system<span>á</span>s</a><span class="vh-sep"></span><a class="vh-sec" href="./">Recursos gratis</a></header>
+<header class="vh"><a class="vh-logo" href="./"><i>s</i><b>system<span>á</span>s</b></a><span class="vh-sep"></span><a class="vh-sec" href="./">Recursos gratis</a></header>
 <main>
 <h1>Cuántas llamadas perdés por no contestar a tiempo</h1>
 <p class="sub">Dejá de perder llamadas por no contestar a tiempo: sabé cuántas son con 4 datos, en el momento.</p>
