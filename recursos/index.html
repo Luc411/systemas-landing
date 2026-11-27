@@ -9,7 +9,7 @@
 <link rel="icon" href="../favicon-32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#1868DB;--ink:#292A2E;--dim:#505258;--soft:#6B6E76;--bg:#F8F8F8;--card:#fff;--line:#EFF0F1;--line2:#DEDFE2;--hl:#E9F2FE;--ok:#1F845A;--raised:0 1px 1px #1E1F2140,0 0 1px #1E1F214F}
+:root{--primary:#0E7F39;--ink:#292A2E;--dim:#505258;--soft:#6B6E76;--bg:#F8F8F8;--card:#fff;--line:#EFF0F1;--line2:#DEDFE2;--hl:#E6F6EC;--ok:#1F845A;--raised:0 1px 1px #1E1F2140,0 0 1px #1E1F214F}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.57 Inter,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 .vh{height:60px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 16px;gap:8px;position:sticky;top:0;z-index:5}
@@ -23,7 +23,8 @@ main{max-width:880px;margin:0 auto;padding:36px 16px 72px}
 h1{font-size:32px;line-height:1.125;letter-spacing:-.5px;font-weight:700;margin:0}
 .lib-sub{color:var(--soft);margin:6px 0 28px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
-.r{background:var(--card);border-radius:12px;box-shadow:var(--raised);padding:18px 20px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:10px;transition:box-shadow .12s}
+.r{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:var(--raised);padding:18px 20px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:10px;transition:box-shadow .12s}
+.r .th{display:block;width:calc(100% + 40px);margin:-18px -20px 4px;aspect-ratio:16/9;object-fit:cover;border-radius:12px 12px 0 0}
 .r:hover{box-shadow:0 8px 12px #1E1F2126,0 0 1px #1E1F214F}
 .r .top{display:flex;align-items:center;justify-content:space-between}
 .tag{font-size:12px;font-weight:600;color:var(--primary);background:var(--hl);border-radius:4px;padding:1px 8px}
@@ -31,12 +32,12 @@ h1{font-size:32px;line-height:1.125;letter-spacing:-.5px;font-weight:700;margin:
 .r h2{font-size:17px;line-height:1.35;letter-spacing:-.2px;margin:0;font-weight:700}
 .r p{margin:0;color:var(--soft);font-size:14px}
 .r .ir{margin-top:auto;font-size:13px;font-weight:600;color:var(--primary)}
-.oferta{margin-top:24px;background:#1868DB;color:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.oferta{margin-top:24px;background:#074435;color:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
 .oferta h2{margin:0 0 8px;font-size:20px;letter-spacing:-.3px}
 .oferta p{margin:0 0 14px;color:rgba(255,255,255,.88);max-width:620px}
 .oferta strong{color:#fff}
 .btns{display:flex;gap:10px;flex-wrap:wrap}
-.btn{display:inline-block;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:6px;background:#fff;color:#1868DB}
+.btn{display:inline-block;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:6px;background:#1ED760;color:#03241C}
 .btn.sec{background:rgba(255,255,255,.16);color:#fff}
 @media (max-width:520px){h1{font-size:26px}}
 </style>
@@ -47,12 +48,12 @@ h1{font-size:32px;line-height:1.125;letter-spacing:-.5px;font-weight:700;margin:
   <h1>Recursos gratis</h1>
   <p class="lib-sub">Para el que vende por Instagram · 6 recursos · se descargan sin dejar tus datos</p>
   <div class="grid">
-    <a class="r" href="tu-voz.pdf"><div class="top"><span class="tag">Tu voz</span><span class="pg">PDF · 6 pág.</span></div><h2>Cómo hacer que tu setter de IA hable como vos</h2><p>Tu forma de escribir, sacada de 50 mensajes tuyos, y las instrucciones para pegar.</p><span class="ir">Descargar →</span></a>
-    <a class="r" href="calculadora.html"><div class="top"><span class="tag">Calculadora</span><span class="pg">Web · 1 min</span></div><h2>Cuántas llamadas perdés por no contestar a tiempo</h2><p>4 datos y te da el número en el momento.</p><span class="ir">Abrir →</span></a>
-    <a class="r" href="diagnostico.pdf"><div class="top"><span class="tag">Diagnóstico</span><span class="pg">PDF · 4 pág.</span></div><h2>Cuántas llamadas y plata perdés por mes</h2><p>6 números de tus chats, 5 cuentas, y sabés dónde se te cae la venta.</p><span class="ir">Descargar →</span></a>
-    <a class="r" href="fuera-de-hora.pdf"><div class="top"><span class="tag">Fuera de hora</span><span class="pg">PDF · 3 pág.</span></div><h2>El 37% te escribe cuando no estás</h2><p>Cómo contar los tuyos en 10 minutos, y qué hacer con los que llegan de noche.</p><span class="ir">Descargar →</span></a>
-    <a class="r" href="costo-setter.pdf"><div class="top"><span class="tag">Costo setter</span><span class="pg">PDF · 3 pág.</span></div><h2>Cuánto te cuesta tu setter con IA</h2><p>Contra uno de carne y hueso y contra no tener ninguno, con tus números.</p><span class="ir">Descargar →</span></a>
-    <a class="r" href="ocho-etapas.pdf"><div class="top"><span class="tag">Ocho etapas</span><span class="pg">PDF · 4 pág.</span></div><h2>Del primer mensaje a una llamada calificada</h2><p>Las 8 etapas de la charla, sin venderle nada por chat.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="tu-voz.pdf"><img class="th" src="img/tu-voz.jpg" alt=""><div class="top"><span class="tag">Tu voz</span><span class="pg">PDF · 6 pág.</span></div><h2>Cómo hacer que tu setter de IA hable como vos</h2><p>Tu forma de escribir, sacada de 50 mensajes tuyos, y las instrucciones para pegar.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="calculadora.html"><img class="th" src="img/diagnostico.jpg" alt=""><div class="top"><span class="tag">Calculadora</span><span class="pg">Web · 1 min</span></div><h2>Cuántas llamadas perdés por no contestar a tiempo</h2><p>4 datos y te da el número en el momento.</p><span class="ir">Abrir →</span></a>
+    <a class="r" href="diagnostico.pdf"><img class="th" src="img/diagnostico.jpg" alt=""><div class="top"><span class="tag">Diagnóstico</span><span class="pg">PDF · 4 pág.</span></div><h2>Cuántas llamadas y plata perdés por mes</h2><p>6 números de tus chats, 5 cuentas, y sabés dónde se te cae la venta.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="fuera-de-hora.pdf"><img class="th" src="img/fuera-de-hora.jpg" alt=""><div class="top"><span class="tag">Fuera de hora</span><span class="pg">PDF · 3 pág.</span></div><h2>El 37% te escribe cuando no estás</h2><p>Cómo contar los tuyos en 10 minutos, y qué hacer con los que llegan de noche.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="costo-setter.pdf"><img class="th" src="img/costo-setter.jpg" alt=""><div class="top"><span class="tag">Costo setter</span><span class="pg">PDF · 3 pág.</span></div><h2>Cuánto te cuesta tu setter con IA</h2><p>Contra uno de carne y hueso y contra no tener ninguno, con tus números.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="ocho-etapas.pdf"><img class="th" src="img/ocho-etapas.jpg" alt=""><div class="top"><span class="tag">Ocho etapas</span><span class="pg">PDF · 4 pág.</span></div><h2>Del primer mensaje a una llamada calificada</h2><p>Las 8 etapas de la charla, sin venderle nada por chat.</p><span class="ir">Descargar →</span></a>
   </div>
   <section class="oferta">
     <h2>Un setter contestando y agendando en tu Instagram, gratis</h2>
