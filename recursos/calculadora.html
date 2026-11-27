@@ -7,40 +7,43 @@
 <meta name="description" content="Cuántas llamadas perdés por mes por no contestar a tiempo, con 4 datos.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="../favicon-32.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EEFBF2;--card:#ffffff;--ink:#1f2622;--soft:#5b6660;--line:#cfe6d7;--accent:#0E7F39;--ok:#0E7F39;--field:#f7fcf9;--banda:#074435}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#03241C;--card:#0b2f25;--ink:#f1f1f1;--soft:#a9a9a9;--line:#333;--accent:#1ED760;--ok:#1ED760;--field:#13201a;--banda:#074435}}
-:root[data-theme="dark"]{--bg:#03241C;--card:#0b2f25;--ink:#f1f1f1;--soft:#a9a9a9;--line:#333;--accent:#1ED760;--ok:#1ED760;--field:#13201a;--banda:#074435}
+:root{--primary:#1868DB;--primary-h:#1558BC;--ink:#292A2E;--dim:#505258;--soft:#6B6E76;--bg:#F8F8F8;--card:#fff;--line:#EFF0F1;--line2:#DEDFE2;--field:#fff;--hl:#E9F2FE;--ok:#1F845A;--raised:0 1px 1px #1E1F2140,0 0 1px #1E1F214F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#E8E9EB;--dim:#B8BBC2;--soft:#9A9DA5;--bg:#16171A;--card:#1F2125;--line:#2C2E33;--line2:#3A3D43;--field:#16171A;--hl:#1C2B44;--primary:#4C8DF0;--primary-h:#6A9FF2;--raised:0 0 0 1px #2C2E33}}
+:root[data-theme="dark"]{--ink:#E8E9EB;--dim:#B8BBC2;--soft:#9A9DA5;--bg:#16171A;--card:#1F2125;--line:#2C2E33;--line2:#3A3D43;--field:#16171A;--hl:#1C2B44;--primary:#4C8DF0;--primary-h:#6A9FF2;--raised:0 0 0 1px #2C2E33}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif}
-main{max-width:560px;margin:0 auto;padding:24px 16px 48px}
-h1{font-size:1.55rem;line-height:1.2;margin:0 0 6px}
-.sub{color:var(--soft);margin:0 0 22px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
-label{display:block;font-weight:600;margin:0 0 4px}
-.hint{display:block;color:var(--soft);font-size:.88rem;font-weight:400;margin-bottom:8px}
-.campo{margin-bottom:18px}
-.campo:last-child{margin-bottom:0}
-input{width:100%;font:inherit;font-size:1.15rem;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink)}
-input:focus{outline:2px solid var(--accent);outline-offset:1px}
-.res{display:grid;gap:12px}
-.num{font-size:2.2rem;font-weight:800;color:var(--accent);line-height:1}
-.etq{color:var(--soft);font-size:.92rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.57 Inter,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.vh{height:60px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 16px;gap:8px;position:sticky;top:0;z-index:5}
+.vh-logo{display:flex;align-items:center;gap:8px;font-size:19px;font-weight:700;letter-spacing:-.3px;color:var(--ink);text-decoration:none}
+.vh-logo i{width:32px;height:32px;border-radius:8px;background:var(--primary);color:#fff;font-style:normal;display:grid;place-items:center;font-size:17px;padding-bottom:2px}
+.vh-logo span{color:var(--primary)}
+.vh-sep{width:1px;height:24px;background:var(--line2);margin:0 8px}
+.vh-sec{font-weight:600;color:var(--dim);font-size:14px;text-decoration:none}
+main{max-width:640px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.6px;font-weight:700;margin:0 0 8px}
+.sub{color:var(--soft);margin:0 0 24px;font-size:15px}
+.card{background:var(--card);border-radius:12px;box-shadow:var(--raised);padding:20px 22px;margin-bottom:16px}
+label{display:block;font-weight:600;margin:0 0 2px}
+.hint{display:block;color:var(--soft);font-size:13px;font-weight:400;margin-bottom:8px}
+.campo{margin-bottom:18px}.campo:last-child{margin-bottom:0}
+input{width:100%;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line2);border-radius:6px;background:var(--field);color:var(--ink)}
+input:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:transparent}
+.res{display:grid;gap:14px}
+.num{font-size:34px;font-weight:700;letter-spacing:-.6px;color:var(--primary);line-height:1.1;font-variant-numeric:tabular-nums}
+.etq{color:var(--soft);font-size:13px;font-weight:600}
 .vacio{color:var(--soft)}
-.cuenta{font-size:.88rem;color:var(--soft);border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
-.cta h2{font-size:1.1rem;margin:0 0 8px}
-.cta p{margin:0 0 8px}
-.cta strong.p{color:var(--accent)}
-.btn{display:inline-block;margin-top:6px;background:#1ED760;color:#03241C;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:30px}
-.cta{background:var(--banda);color:#fff;border:0}.cta h2{color:#fff}.cta p{color:#d8efe2}.cta strong{color:#1ED760}
-.marca{font-weight:700;color:var(--accent);margin-bottom:18px}
-.priv{font-size:.82rem;color:var(--soft);text-align:center;margin-top:18px}
+.cuenta{font-size:13px;color:var(--soft);border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.cta{background:#1868DB;color:#fff;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.cta h2{font-size:18px;margin:0 0 8px;color:#fff}.cta p{margin:0 0 8px;color:rgba(255,255,255,.88)}.cta strong{color:#fff}
+.btn{display:inline-block;margin-top:6px;background:#fff;color:#1868DB;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:6px}
+.btn:hover{background:#E9F2FE}
+.priv{font-size:12px;color:var(--soft);text-align:center;margin-top:18px}
 </style>
 </head>
 <body>
+<header class="vh"><a class="vh-logo" href="./"><i>s</i>system<span>á</span>s</a><span class="vh-sep"></span><a class="vh-sec" href="./">Recursos gratis</a></header>
 <main>
-<div class="marca">systemás</div>
 <h1>Cuántas llamadas perdés por no contestar a tiempo</h1>
 <p class="sub">Dejá de perder llamadas por no contestar a tiempo: sabé cuántas son con 4 datos, en el momento.</p>
 

@@ -7,48 +7,59 @@
 <meta name="description" content="Guías gratis para el que vende por Instagram y quiere un setter que conteste y agende.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="../favicon-32.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EEFBF2;--card:#fff;--ink:#1f2622;--soft:#5b6660;--line:#cfe6d7;--accent:#0E7F39}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#03241C;--card:#0b2f25;--ink:#eef6f1;--soft:#a7c2b3;--line:#1d4a3a;--accent:#1ED760}}
-:root[data-theme="dark"]{--bg:#03241C;--card:#0b2f25;--ink:#eef6f1;--soft:#a7c2b3;--line:#1d4a3a;--accent:#1ED760}
+:root{--primary:#1868DB;--ink:#292A2E;--dim:#505258;--soft:#6B6E76;--bg:#F8F8F8;--card:#fff;--line:#EFF0F1;--line2:#DEDFE2;--hl:#E9F2FE;--ok:#1F845A;--raised:0 1px 1px #1E1F2140,0 0 1px #1E1F214F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#E8E9EB;--dim:#B8BBC2;--soft:#9A9DA5;--bg:#16171A;--card:#1F2125;--line:#2C2E33;--line2:#3A3D43;--hl:#1C2B44;--primary:#4C8DF0;--raised:0 0 0 1px #2C2E33}}
+:root[data-theme="dark"]{--ink:#E8E9EB;--dim:#B8BBC2;--soft:#9A9DA5;--bg:#16171A;--card:#1F2125;--line:#2C2E33;--line2:#3A3D43;--hl:#1C2B44;--primary:#4C8DF0;--raised:0 0 0 1px #2C2E33}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif}
-.banda{background:#074435;color:#fff;padding:40px 16px 56px}
-.banda .in,main{max-width:640px;margin:0 auto}
-.marca{font-weight:700;margin-bottom:28px}.marca span{color:#1ED760}
-h1{font-size:2rem;line-height:1.15;margin:0 0 12px}h1 em{font-style:normal;color:#1ED760}
-.banda p{color:#d8efe2;margin:0}
-main{padding:0 16px 56px;margin-top:-28px}
-.r{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px;text-decoration:none;color:inherit}
-.r:hover{border-color:var(--accent)}
-.tag{flex:none;font-size:.7rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;background:#1ED760;color:#03241C;border-radius:20px;padding:3px 10px;margin-top:3px}
-.r h2{font-size:1.05rem;margin:0 0 4px;line-height:1.3}
-.r p{margin:0;color:var(--soft);font-size:.92rem}
-.pie{background:#074435;color:#d8efe2;border-radius:14px;padding:22px;margin-top:22px}
-.pie strong{color:#1ED760}
-.btn{display:inline-block;margin-top:10px;background:#1ED760;color:#03241C;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:30px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.57 Inter,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.vh{height:60px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 16px;gap:8px;position:sticky;top:0;z-index:5}
+.vh-logo{display:flex;align-items:center;gap:8px;font-size:19px;font-weight:700;letter-spacing:-.3px;color:var(--ink);text-decoration:none}
+.vh-logo i{width:32px;height:32px;border-radius:8px;background:var(--primary);color:#fff;font-style:normal;display:grid;place-items:center;font-size:17px;padding-bottom:2px}
+.vh-logo span{color:var(--primary)}
+.vh-sep{width:1px;height:24px;background:var(--line2);margin:0 8px}
+.vh-sec{font-weight:600;color:var(--dim);font-size:14px}
+main{max-width:880px;margin:0 auto;padding:36px 16px 72px}
+h1{font-size:32px;line-height:1.125;letter-spacing:-.5px;font-weight:700;margin:0}
+.lib-sub{color:var(--soft);margin:6px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.r{background:var(--card);border-radius:12px;box-shadow:var(--raised);padding:18px 20px;text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:10px;transition:box-shadow .12s}
+.r:hover{box-shadow:0 8px 12px #1E1F2126,0 0 1px #1E1F214F}
+.r .top{display:flex;align-items:center;justify-content:space-between}
+.tag{font-size:12px;font-weight:600;color:var(--primary);background:var(--hl);border-radius:4px;padding:1px 8px}
+.pg{font-size:12px;color:var(--soft);font-variant-numeric:tabular-nums}
+.r h2{font-size:17px;line-height:1.35;letter-spacing:-.2px;margin:0;font-weight:700}
+.r p{margin:0;color:var(--soft);font-size:14px}
+.r .ir{margin-top:auto;font-size:13px;font-weight:600;color:var(--primary)}
+.oferta{margin-top:24px;background:#1868DB;color:#fff;border-radius:12px;padding:24px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.oferta h2{margin:0 0 8px;font-size:20px;letter-spacing:-.3px}
+.oferta p{margin:0 0 14px;color:rgba(255,255,255,.88);max-width:620px}
+.oferta strong{color:#fff}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:6px;background:#fff;color:#1868DB}
+.btn.sec{background:rgba(255,255,255,.16);color:#fff}
+@media (max-width:520px){h1{font-size:26px}}
 </style>
 </head>
 <body>
-<div class="banda"><div class="in">
-  <div class="marca">system<span>á</span>s</div>
-  <h1>Recursos <em>gratis</em> para el que vende por Instagram</h1>
-  <p>Para que no se te enfríe ni una charla. Descargalos sin dejar tus datos.</p>
-</div></div>
+<header class="vh"><a class="vh-logo" href="./"><i>s</i>system<span>á</span>s</a><span class="vh-sep"></span><span class="vh-sec">Recursos gratis</span></header>
 <main>
-  <a class="r" href="tu-voz.pdf"><span class="tag">PDF</span><div><h2>Cómo hacer que tu setter de IA hable como vos</h2><p>Tu forma de escribir, sacada de 50 mensajes tuyos, y las instrucciones para pegar.</p></div></a>
-  <a class="r" href="calculadora.html"><span class="tag">Web</span><div><h2>Cuántas llamadas perdés por no contestar a tiempo</h2><p>La calculadora: 4 datos y te da el número en el momento.</p></div></a>
-  <a class="r" href="diagnostico.pdf"><span class="tag">PDF</span><div><h2>El diagnóstico de cuántas llamadas y plata perdés por mes</h2><p>6 números de tus chats, 5 cuentas, y sabés dónde se te cae la venta.</p></div></a>
-  <a class="r" href="fuera-de-hora.pdf"><span class="tag">PDF</span><div><h2>El 37% te escribe cuando no estás</h2><p>Cómo contar los tuyos en 10 minutos, y qué hacer con los que llegan de noche.</p></div></a>
-  <a class="r" href="costo-setter.pdf"><span class="tag">PDF</span><div><h2>Cuánto te cuesta tu setter con IA</h2><p>Contra uno de carne y hueso y contra no tener ninguno, con tus números.</p></div></a>
-  <a class="r" href="ocho-etapas.pdf"><span class="tag">PDF</span><div><h2>Cómo pasar de tu primer mensaje a una llamada calificada</h2><p>Las 8 etapas de la charla, sin venderle nada por chat.</p></div></a>
-  <div class="pie">
-    <p>Estoy instalando el setter completo <strong>gratis a cinco personas</strong>, a cambio de que lo usen 30 días, me den su opinión y graben un video. Son cinco <strong>porque la instalación la hago yo, llamada por llamada, y la pago yo.</strong></p>
-    <a class="btn" href="instalacion-gratis.pdf">Ver qué incluye</a>
-    <a class="btn" href="https://ig.me/m/luca.abalos">Mandame SETTER por mensaje</a>
+  <h1>Recursos gratis</h1>
+  <p class="lib-sub">Para el que vende por Instagram · 6 recursos · se descargan sin dejar tus datos</p>
+  <div class="grid">
+    <a class="r" href="tu-voz.pdf"><div class="top"><span class="tag">Tu voz</span><span class="pg">PDF · 6 pág.</span></div><h2>Cómo hacer que tu setter de IA hable como vos</h2><p>Tu forma de escribir, sacada de 50 mensajes tuyos, y las instrucciones para pegar.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="calculadora.html"><div class="top"><span class="tag">Calculadora</span><span class="pg">Web · 1 min</span></div><h2>Cuántas llamadas perdés por no contestar a tiempo</h2><p>4 datos y te da el número en el momento.</p><span class="ir">Abrir →</span></a>
+    <a class="r" href="diagnostico.pdf"><div class="top"><span class="tag">Diagnóstico</span><span class="pg">PDF · 4 pág.</span></div><h2>Cuántas llamadas y plata perdés por mes</h2><p>6 números de tus chats, 5 cuentas, y sabés dónde se te cae la venta.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="fuera-de-hora.pdf"><div class="top"><span class="tag">Fuera de hora</span><span class="pg">PDF · 3 pág.</span></div><h2>El 37% te escribe cuando no estás</h2><p>Cómo contar los tuyos en 10 minutos, y qué hacer con los que llegan de noche.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="costo-setter.pdf"><div class="top"><span class="tag">Costo setter</span><span class="pg">PDF · 3 pág.</span></div><h2>Cuánto te cuesta tu setter con IA</h2><p>Contra uno de carne y hueso y contra no tener ninguno, con tus números.</p><span class="ir">Descargar →</span></a>
+    <a class="r" href="ocho-etapas.pdf"><div class="top"><span class="tag">Ocho etapas</span><span class="pg">PDF · 4 pág.</span></div><h2>Del primer mensaje a una llamada calificada</h2><p>Las 8 etapas de la charla, sin venderle nada por chat.</p><span class="ir">Descargar →</span></a>
   </div>
+  <section class="oferta">
+    <h2>Un setter contestando y agendando en tu Instagram, gratis</h2>
+    <p>Estoy instalando el setter completo <strong>gratis a cinco personas</strong>, a cambio de que lo usen 30 días, me den su opinión y graben un video. Son cinco <strong>porque la instalación la hago yo, llamada por llamada, y la pago yo.</strong></p>
+    <div class="btns"><a class="btn" href="https://ig.me/m/luca.abalos">Mandame SETTER por mensaje</a><a class="btn sec" href="instalacion-gratis.pdf">Ver qué incluye</a></div>
+  </section>
 </main>
 </body>
 </html>
